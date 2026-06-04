@@ -1,16 +1,47 @@
-## Hi there 👋
+Infrastructure, Microsoft 365, Networking, Virtualization and Security Operations.
 
-<!--
-**dwillkadm/dwillkadm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Areas of Expertise
 
-Here are some ideas to get you started:
+- Microsoft 365 Administration
+- Entra ID (Azure AD)
+- Active Directory
+- Windows Server
+- Networking & VLANs
+- Virtualization (Hyper-V / VMware)
+- PowerShell Automation
+- Cybersecurity
+- IT Infrastructure
+- Incident Response
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Focus
+
+- Infrastructure Automation
+- Security Hardening
+- Identity Management
+- Cloud Administration
+- Secure System Design
+
+### Technologies
+
+| Area | Technologies |
+|--------|--------|
+| Identity | Active Directory, Entra ID |
+| Microsoft | Microsoft 365, Exchange Online, SharePoint |
+| Virtualization | Hyper-V, VMware |
+| Networking | TCP/IP, DNS, DHCP, VLANs, VPN |
+| Security | MFA, Conditional Access, Defender |
+| Automation | PowerShell |
+| Systems | Windows Server |
+
+### Projects
+
+- Infrastructure Documentation
+- Security Audits
+- Microsoft 365 Administration
+- Network Architecture
+- Automation Scripts
+- Cybersecurity Labs
+
+### Professional Interests
+
+Enterprise Infrastructure, Cybersecurity, Cloud Technologies, Automation and Systems Administration.
